@@ -3,25 +3,25 @@
 class Ascribe < Formula
   desc "Documentation as code: Markdown with directives, checked and built"
   homepage "https://ascribed-dev.com"
-  version "0.5.0"
+  version "0.5.1"
   license "MPL-2.0"
 
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/ascribed-dev/ascribe/releases/download/v0.5.0/ascribe-0.5.0-darwin-arm64.tar.gz"
-      sha256 "9a4dbb9a647bbf478fc23f6fcd61433ea5c02b5fb9c508e3a2df6d93eab3f523"
+      url "https://github.com/ascribed-dev/ascribe/releases/download/v0.5.1/ascribe-0.5.1-darwin-arm64.tar.gz"
+      sha256 "a328dff9bfb19a24418636b86030f2af72ac1873f29247e66f9c6730dcfda18c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ascribed-dev/ascribe/releases/download/v0.5.0/ascribe-0.5.0-linux-arm64.tar.gz"
-      sha256 "a7158a43604c8e4f77178a0b1a2b7740448b3f7e5b2d933c1db0fea35d0c3351"
+      url "https://github.com/ascribed-dev/ascribe/releases/download/v0.5.1/ascribe-0.5.1-linux-arm64.tar.gz"
+      sha256 "df73a4fbff37b748ce2418ac0a35f3542f8d14aaa16c35b17517618c81207dab"
     end
     on_intel do
-      url "https://github.com/ascribed-dev/ascribe/releases/download/v0.5.0/ascribe-0.5.0-linux-x64.tar.gz"
-      sha256 "9a336ecd344fecf351b4ab013cb4aa2017ec0d7d5ad6322f6d8b762df10a751f"
+      url "https://github.com/ascribed-dev/ascribe/releases/download/v0.5.1/ascribe-0.5.1-linux-x64.tar.gz"
+      sha256 "deb30b4ac42f810f24a430a60ed1f61d1ac4d0b5d4538acd9d35de452a78cb1f"
     end
   end
 
